@@ -1,5 +1,0 @@
-C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Release\Mods\mod\publish\modinfo.json
-C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Release\Mods\mod\publish\modicon.png
-C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Release\Mods\mod\publish\EntityGuard.dll
-C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Release\Mods\mod\publish\EntityGuard.deps.json
-C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Release\Mods\mod\publish\EntityGuard.pdb
