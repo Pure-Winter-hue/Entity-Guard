@@ -1,0 +1,103 @@
+{
+	"editor": {
+		"allAngles": false,
+		"entityTextureMode": true
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+		"deed": [16,16]
+	},
+	"textures": {
+		"deed": "item/deed"
+	},
+	"elements": [
+		{
+			"name": "origin",
+			"from": [ 0.0, 0.0, 0.0 ],
+			"to": [ 0.0, 0.0, 0.0 ],
+			"uv": [ 1.5, 1.0 ],
+			"rotationOrigin": [ 8.0, 0.0, 8.0 ],
+			"faces": {
+				"north": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"east": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"south": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"west": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"up": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"down": { "texture": "#deed", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+			},
+			"children": [
+				{
+					"name": "Paper-mid",
+					"from": [ 3.0, 1.1, 3.0 ],
+					"to": [ 13.0, 1.6, 13.0 ],
+					"autoUnwrap": false,
+					"uv": [ 4.0, 4.0 ],
+					"rotationOrigin": [ 8.0, 1.3, 8.0 ],
+					"rotationX": 4.0,
+					"faces": {
+						"north": { "texture": "#deed", "uv": [ 10.5, 6.0, 11.0, 16.0 ], "rotation": 90 },
+						"east": { "texture": "#deed", "uv": [ 11.0, 6.0, 11.5, 16.0 ], "rotation": 90 },
+						"south": { "texture": "#deed", "uv": [ 0.0, 0.0, 10.0, 0.5 ], "enabled": false },
+						"west": { "texture": "#deed", "uv": [ 11.5, 6.0, 12.0, 16.0 ], "rotation": 90 },
+						"up": { "texture": "#deed", "uv": [ 0.0, 4.0, 10.0, 14.0 ] },
+						"down": { "texture": "#deed", "uv": [ 0.0, 4.0, 10.0, 14.0 ] }
+					},
+					"children": [
+						{
+							"name": "paper-high",
+							"from": [ 0.0, 0.0, -4.0 ],
+							"to": [ 10.0, 0.5, 0.0 ],
+							"autoUnwrap": false,
+							"uv": [ 10.5, 0.5 ],
+							"rotationOrigin": [ 5.0, 0.0, 0.0 ],
+							"rotationX": 20.0,
+							"faces": {
+								"north": { "texture": "#deed", "uv": [ 12.0, 6.0, 12.5, 16.0 ], "rotation": 90 },
+								"east": { "texture": "#deed", "uv": [ 10.0, 5.0, 14.0, 5.5 ] },
+								"south": { "texture": "#deed", "uv": [ 0.0, 0.0, 10.0, 0.5 ], "enabled": false },
+								"west": { "texture": "#deed", "uv": [ 10.0, 4.5, 14.0, 5.0 ] },
+								"up": { "texture": "#deed", "uv": [ 0.0, 0.0, 10.0, 4.0 ] },
+								"down": { "texture": "#deed", "uv": [ 0.0, 0.0, 10.0, 4.0 ] }
+							}
+						},
+						{
+							"name": "paper-low",
+							"from": [ 0.0, 0.0, 10.0 ],
+							"to": [ 10.0, 0.5, 12.0 ],
+							"autoUnwrap": false,
+							"uv": [ 9.5, 7.5 ],
+							"rotationOrigin": [ 5.0, 0.5, 10.0 ],
+							"rotationX": 22.5,
+							"faces": {
+								"north": { "texture": "#deed", "uv": [ 0.0, 0.0, 10.0, 0.5 ], "enabled": false },
+								"east": { "texture": "#deed", "uv": [ 10.0, 5.5, 12.0, 6.0 ] },
+								"south": { "texture": "#deed", "uv": [ 10.0, 6.0, 10.5, 16.0 ], "rotation": 90 },
+								"west": { "texture": "#deed", "uv": [ 12.0, 5.5, 14.0, 6.0 ] },
+								"up": { "texture": "#deed", "uv": [ 0.0, 14.0, 10.0, 16.0 ] },
+								"down": { "texture": "#deed", "uv": [ 0.0, 14.0, 10.0, 16.0 ] }
+							}
+						},
+						{
+							"name": "seal",
+							"from": [ 6.2, 0.0, 7.8 ],
+							"to": [ 8.6, 0.51, 10.2 ],
+							"autoUnwrap": false,
+							"uv": [ 4.0, 4.0 ],
+							"rotationOrigin": [ 7.4, 0.0, 8.8 ],
+							"rotationX": 0.0,
+							"rotationY": 4.7,
+							"faces": {
+								"north": { "texture": "#deed", "uv": [ 10.5, 6.0, 11.0, 8.0 ], "rotation": 90, "windMode": [-1,-1,-1,-1], "enabled": false },
+								"east": { "texture": "#deed", "uv": [ 11.0, 6.0, 11.5, 8.0 ], "rotation": 90, "windMode": [-1,-1,-1,-1], "enabled": false },
+								"south": { "texture": "#deed", "uv": [ 0.0, 0.0, 2.0, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"west": { "texture": "#deed", "uv": [ -1.5, 109.0, 59.0, 113.0 ], "rotation": 90, "autoUv": false, "windMode": [-1,-1,-1,-1], "enabled": false },
+								"up": { "texture": "#deed", "uv": [ 12.0, 0.5, 14.5, 3.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+								"down": { "texture": "#deed", "uv": [ 0.0, 4.0, 2.0, 6.0 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+							}
+						}
+					]
+				}
+			]
+		}
+	]}

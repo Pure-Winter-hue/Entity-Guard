@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Atto dell'entità",
+  "chat-entityguard-claimed": "Rivendicato.",
+  "chat-entityguard-unbound": "Rivendicazione rimossa.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Fai clic destro su un'entità per rivendicarla o annullare la rivendicazione. Clona posizione e stato, inclusi accessori/inventario.</i></font>",
+  "chat-entityguard-deed-cooldown": "Attendi un momento prima di usare di nuovo l'atto.",
+  "chat-entityguard-info-too-long": "Uno o più campi superano {0} caratteri.",
+  "chat-entityguard-info-saved": "Info entità salvate.",
+  "gui-entityinfo-title": "Info entità",
+  "gui-entityinfo-claimed": "Rivendicato: {0}",
+  "gui-entityinfo-name": "Nome:",
+  "gui-entityinfo-appearance": "Aspetto:",
+  "gui-entityinfo-wearing": "Indossa:",
+  "gui-entityinfo-save": "Salva",
+  "gui-entityinfo-cancel": "Annulla",
+  "gui-entityinfo-maxchars": "({0} caratteri max ciascuno)",
+  "chat-entityguard-max-per-user": "Il numero massimo di entità protette è {0}. Prima annulla la rivendicazione di un'entità!",
+  "chat-entityguard-max-per-server": "Il server ha raggiunto il numero massimo di entità protette ({0}). Rivendicazione negata.",
+  "chat-entityguard-not-whitelisted": "Questo tipo di entità non è nella whitelist di questo server. ({0})"
+}

@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "سند الكيان",
+  "chat-entityguard-claimed": "تمّ الادعاء.",
+  "chat-entityguard-unbound": "تم إلغاء الادعاء.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>انقر بزر الفأرة الأيمن على كيان للمطالبة به أو إلغاء المطالبة. ينسخ الموقع والحالة، بما في ذلك المرفقات/المخزون.</i></font>",
+  "chat-entityguard-deed-cooldown": "يرجى الانتظار لحظة قبل استخدام السند مرة أخرى.",
+  "chat-entityguard-info-too-long": "حقل واحد أو أكثر يتجاوز {0} حرفًا.",
+  "chat-entityguard-info-saved": "تم حفظ معلومات الكيان.",
+  "gui-entityinfo-title": "معلومات الكيان",
+  "gui-entityinfo-claimed": "تمّ الادعاء: {0}",
+  "gui-entityinfo-name": "الاسم:",
+  "gui-entityinfo-appearance": "المظهر:",
+  "gui-entityinfo-wearing": "الملابس:",
+  "gui-entityinfo-save": "حفظ",
+  "gui-entityinfo-cancel": "إلغاء",
+  "gui-entityinfo-maxchars": "(حد أقصى {0} حرف لكل حقل)",
+  "chat-entityguard-max-per-user": "الحد الأقصى لعدد الكيانات المحمية هو {0}. ألغِ ادعاء كيان أولًا!",
+  "chat-entityguard-max-per-server": "وصل الخادم إلى الحد الأقصى للكيانات المحمية ({0}). تم رفض الادعاء.",
+  "chat-entityguard-not-whitelisted": "هذا النوع من الكيانات غير موجود في القائمة البيضاء لهذا الخادم. ({0})"
+}

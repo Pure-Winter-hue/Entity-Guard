@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entity Deed",
+  "chat-entityguard-claimed": "Claimed.",
+  "chat-entityguard-unbound": "Unbound claim.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Right click an entity to claim or unclaim. Clones location and state, including attachables/inventory.</i></font>",
+  "chat-entityguard-deed-cooldown": "Please wait a moment before using the deed again.",
+  "chat-entityguard-info-too-long": "One or more fields exceed {0} characters.",
+  "chat-entityguard-info-saved": "Entity info saved.",
+  "gui-entityinfo-title": "Entity Info",
+  "gui-entityinfo-claimed": "Claimed: {0}",
+  "gui-entityinfo-name": "Name:",
+  "gui-entityinfo-appearance": "Appearance:",
+  "gui-entityinfo-wearing": "Wearing:",
+  "gui-entityinfo-save": "Save",
+  "gui-entityinfo-cancel": "Cancel",
+  "gui-entityinfo-maxchars": "({0} chars max each)",
+  "chat-entityguard-max-per-user": "The maximum number of protected entities is {0}. Unclaim an entity first!",
+  "chat-entityguard-max-per-server": "Server has reached the maximum protected entities ({0}). Claim denied.",
+  "chat-entityguard-not-whitelisted": "This entity type is not on this server's whitelist. ({0})"
+}

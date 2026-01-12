@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entitetsbrev",
+  "chat-entityguard-claimed": "Anspråk taget.",
+  "chat-entityguard-unbound": "Anspråk borttaget.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Högerklicka på en entitet för att göra anspråk eller släppa anspråk. Klonar plats och tillstånd, inklusive fästen/inventarie.</i></font>",
+  "chat-entityguard-deed-cooldown": "Vänta en stund innan du använder brevet igen.",
+  "chat-entityguard-info-too-long": "Ett eller flera fält överskrider {0} tecken.",
+  "chat-entityguard-info-saved": "Entitetsinfo sparad.",
+  "gui-entityinfo-title": "Entitetsinfo",
+  "gui-entityinfo-claimed": "Anspråk: {0}",
+  "gui-entityinfo-name": "Namn:",
+  "gui-entityinfo-appearance": "Utseende:",
+  "gui-entityinfo-wearing": "Bär:",
+  "gui-entityinfo-save": "Spara",
+  "gui-entityinfo-cancel": "Avbryt",
+  "gui-entityinfo-maxchars": "({0} tecken max per fält)",
+  "chat-entityguard-max-per-user": "Maximalt antal skyddade entiteter är {0}. Släpp en entitet först!",
+  "chat-entityguard-max-per-server": "Servern har nått det maximala antalet skyddade entiteter ({0}). Anspråk nekades.",
+  "chat-entityguard-not-whitelisted": "Den här entitetstypen finns inte på serverns vitlista. ({0})"
+}

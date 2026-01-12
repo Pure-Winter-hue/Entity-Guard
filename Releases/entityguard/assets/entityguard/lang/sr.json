@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Исправа ентитета",
+  "chat-entityguard-claimed": "Преузето.",
+  "chat-entityguard-unbound": "Захтев уклоњен.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Десни клик на ентитет да га преузмеш или ослободиш. Клонира локацију и стање, укључујући додатке/инвентар.</i></font>",
+  "chat-entityguard-deed-cooldown": "Сачекај тренутак пре него што поново употребиш исправу.",
+  "chat-entityguard-info-too-long": "Једно или више поља прелази {0} знакова.",
+  "chat-entityguard-info-saved": "Информације о ентитету су сачуване.",
+  "gui-entityinfo-title": "Инфо о ентитету",
+  "gui-entityinfo-claimed": "Преузето: {0}",
+  "gui-entityinfo-name": "Име:",
+  "gui-entityinfo-appearance": "Изглед:",
+  "gui-entityinfo-wearing": "Носи:",
+  "gui-entityinfo-save": "Сачувај",
+  "gui-entityinfo-cancel": "Откажи",
+  "gui-entityinfo-maxchars": "(макс. {0} знакова по пољу)",
+  "chat-entityguard-max-per-user": "Максималан број заштићених ентитета је {0}. Прво ослободи ентитет!",
+  "chat-entityguard-max-per-server": "Сервер је достигао максималан број заштићених ентитета ({0}). Захтев одбијен.",
+  "chat-entityguard-not-whitelisted": "Овај тип ентитета није на белој листи овог сервера. ({0})"
+}

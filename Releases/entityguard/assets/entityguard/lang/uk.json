@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Акт сутності",
+  "chat-entityguard-claimed": "Закріплено.",
+  "chat-entityguard-unbound": "Закріплення знято.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Клацніть ПКМ по сутності, щоб закріпити або зняти закріплення. Клонує місце й стан, включно з прикріпленими речами/інвентарем.</i></font>",
+  "chat-entityguard-deed-cooldown": "Зачекайте мить, перш ніж знову використовувати акт.",
+  "chat-entityguard-info-too-long": "Одне або кілька полів перевищують {0} символів.",
+  "chat-entityguard-info-saved": "Інформацію про сутність збережено.",
+  "gui-entityinfo-title": "Інформація про сутність",
+  "gui-entityinfo-claimed": "Закріплено: {0}",
+  "gui-entityinfo-name": "Ім’я:",
+  "gui-entityinfo-appearance": "Зовнішність:",
+  "gui-entityinfo-wearing": "Одяг:",
+  "gui-entityinfo-save": "Зберегти",
+  "gui-entityinfo-cancel": "Скасувати",
+  "gui-entityinfo-maxchars": "(не більше {0} символів кожне)",
+  "chat-entityguard-max-per-user": "Максимальна кількість захищених сутностей: {0}. Спочатку зніміть закріплення з сутності!",
+  "chat-entityguard-max-per-server": "Сервер досяг максимальної кількості захищених сутностей ({0}). Закріплення відхилено.",
+  "chat-entityguard-not-whitelisted": "Цей тип сутності не входить до білого списку цього сервера. ({0})"
+}

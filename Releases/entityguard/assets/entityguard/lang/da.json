@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entitetsskøde",
+  "chat-entityguard-claimed": "Krævet.",
+  "chat-entityguard-unbound": "Krav fjernet.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Højreklik på en entitet for at kræve eller frigive den. Kloner placering og tilstand, inkl. vedhæftninger/inventar.</i></font>",
+  "chat-entityguard-deed-cooldown": "Vent et øjeblik, før du bruger skødet igen.",
+  "chat-entityguard-info-too-long": "Et eller flere felter overstiger {0} tegn.",
+  "chat-entityguard-info-saved": "Entitetsinfo gemt.",
+  "gui-entityinfo-title": "Entitetsinfo",
+  "gui-entityinfo-claimed": "Krævet: {0}",
+  "gui-entityinfo-name": "Navn:",
+  "gui-entityinfo-appearance": "Udseende:",
+  "gui-entityinfo-wearing": "Bærer:",
+  "gui-entityinfo-save": "Gem",
+  "gui-entityinfo-cancel": "Annuller",
+  "gui-entityinfo-maxchars": "({0} tegn maks pr. felt)",
+  "chat-entityguard-max-per-user": "Det maksimale antal beskyttede entiteter er {0}. Frigiv en entitet først!",
+  "chat-entityguard-max-per-server": "Serveren har nået det maksimale antal beskyttede entiteter ({0}). Krav afvist.",
+  "chat-entityguard-not-whitelisted": "Denne entitetstype er ikke på denne servers hvidliste. ({0})"
+}

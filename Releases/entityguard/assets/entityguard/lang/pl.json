@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Akt encji",
+  "chat-entityguard-claimed": "Przejęto.",
+  "chat-entityguard-unbound": "Cofnięto roszczenie.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Kliknij prawym przyciskiem na encję, aby ją przejąć lub zwolnić. Klonuje położenie i stan, w tym dodatki/ekwipunek.</i></font>",
+  "chat-entityguard-deed-cooldown": "Odczekaj chwilę przed ponownym użyciem aktu.",
+  "chat-entityguard-info-too-long": "Jedno lub więcej pól przekracza {0} znaków.",
+  "chat-entityguard-info-saved": "Zapisano informacje o encji.",
+  "gui-entityinfo-title": "Informacje o encji",
+  "gui-entityinfo-claimed": "Przejęto: {0}",
+  "gui-entityinfo-name": "Nazwa:",
+  "gui-entityinfo-appearance": "Wygląd:",
+  "gui-entityinfo-wearing": "Nosi:",
+  "gui-entityinfo-save": "Zapisz",
+  "gui-entityinfo-cancel": "Anuluj",
+  "gui-entityinfo-maxchars": "(maks. {0} znaków każde)",
+  "chat-entityguard-max-per-user": "Maksymalna liczba chronionych encji to {0}. Najpierw zwolnij encję!",
+  "chat-entityguard-max-per-server": "Serwer osiągnął maksymalną liczbę chronionych encji ({0}). Przejęcie odrzucone.",
+  "chat-entityguard-not-whitelisted": "Ten typ encji nie znajduje się na białej liście tego serwera. ({0})"
+}

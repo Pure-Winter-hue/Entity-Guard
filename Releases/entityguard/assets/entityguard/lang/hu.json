@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entitás okirat",
+  "chat-entityguard-claimed": "Igényelve.",
+  "chat-entityguard-unbound": "Igénylés feloldva.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Kattints jobb gombbal egy entitásra az igényléshez vagy az igénylés megszüntetéséhez. Klónozza a helyzetet és az állapotot, beleértve a csatolmányokat/leltárt.</i></font>",
+  "chat-entityguard-deed-cooldown": "Kérjük, várj egy pillanatot, mielőtt újra használod az okiratot.",
+  "chat-entityguard-info-too-long": "Egy vagy több mező meghaladja a(z) {0} karaktert.",
+  "chat-entityguard-info-saved": "Entitásadatok mentve.",
+  "gui-entityinfo-title": "Entitás infó",
+  "gui-entityinfo-claimed": "Igényelve: {0}",
+  "gui-entityinfo-name": "Név:",
+  "gui-entityinfo-appearance": "Megjelenés:",
+  "gui-entityinfo-wearing": "Viselt:",
+  "gui-entityinfo-save": "Mentés",
+  "gui-entityinfo-cancel": "Mégse",
+  "gui-entityinfo-maxchars": "({0} karakter max mezőnként)",
+  "chat-entityguard-max-per-user": "A védett entitások maximális száma {0}. Előbb szüntess meg egy igénylést!",
+  "chat-entityguard-max-per-server": "A szerver elérte a védett entitások maximális számát ({0}). Igénylés elutasítva.",
+  "chat-entityguard-not-whitelisted": "Ez az entitástípus nincs a szerver fehérlistáján. ({0})"
+}

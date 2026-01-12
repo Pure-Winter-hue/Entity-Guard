@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Akto de ento",
+  "chat-entityguard-claimed": "Postulita.",
+  "chat-entityguard-unbound": "Postulo nuligita.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Dekstre alklaku enton por postuli aŭ malpostuli. Klonas lokon kaj staton, inkluzive de aldonitaĵoj/inventaro.</i></font>",
+  "chat-entityguard-deed-cooldown": "Bonvolu atendi momenton antaŭ ol uzi la akton denove.",
+  "chat-entityguard-info-too-long": "Unu aŭ pluraj kampoj superas {0} signojn.",
+  "chat-entityguard-info-saved": "Informoj pri ento konservitaj.",
+  "gui-entityinfo-title": "Informoj pri ento",
+  "gui-entityinfo-claimed": "Postulita: {0}",
+  "gui-entityinfo-name": "Nomo:",
+  "gui-entityinfo-appearance": "Aspekto:",
+  "gui-entityinfo-wearing": "Portas:",
+  "gui-entityinfo-save": "Konservi",
+  "gui-entityinfo-cancel": "Nuligi",
+  "gui-entityinfo-maxchars": "({0} signoj maks po kampo)",
+  "chat-entityguard-max-per-user": "La maksimuma nombro de protektitaj entoj estas {0}. Unue malpostulu enton!",
+  "chat-entityguard-max-per-server": "La servilo atingis la maksimuman nombron de protektitaj entoj ({0}). Postulo rifuzita.",
+  "chat-entityguard-not-whitelisted": "Ĉi tiu enta tipo ne estas en la blanka listo de la servilo. ({0})"
+}

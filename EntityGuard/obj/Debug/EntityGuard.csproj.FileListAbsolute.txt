@@ -1,0 +1,14 @@
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Debug\Mods\mod\modinfo.json
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Debug\Mods\mod\modicon.png
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Debug\Mods\mod\EntityGuard.deps.json
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Debug\Mods\mod\EntityGuard.dll
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\bin\Debug\Mods\mod\EntityGuard.pdb
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.csproj.AssemblyReference.cache
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.AssemblyInfoInputs.cache
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.AssemblyInfo.cs
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.csproj.CoreCompileInputs.cache
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.dll
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\refint\EntityGuard.dll
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\EntityGuard.pdb
+C:\Users\Phoenix\source\repos\EntityGuard\EntityGuard\obj\Debug\ref\EntityGuard.dll

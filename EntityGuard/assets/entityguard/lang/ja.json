@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "エンティティ証書",
+  "chat-entityguard-claimed": "登録しました。",
+  "chat-entityguard-unbound": "登録解除しました。",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>エンティティを右クリックして登録／解除します。位置と状態（アタッチメント／インベントリを含む）を複製します。</i></font>",
+  "chat-entityguard-deed-cooldown": "証書を再使用する前に少し待ってください。",
+  "chat-entityguard-info-too-long": "1つ以上の項目が{0}文字を超えています。",
+  "chat-entityguard-info-saved": "エンティティ情報を保存しました。",
+  "gui-entityinfo-title": "エンティティ情報",
+  "gui-entityinfo-claimed": "登録: {0}",
+  "gui-entityinfo-name": "名前:",
+  "gui-entityinfo-appearance": "外見:",
+  "gui-entityinfo-wearing": "装備:",
+  "gui-entityinfo-save": "保存",
+  "gui-entityinfo-cancel": "キャンセル",
+  "gui-entityinfo-maxchars": "(各{0}文字まで)",
+  "chat-entityguard-max-per-user": "保護できるエンティティ数の上限は{0}です。先に登録を解除してください！",
+  "chat-entityguard-max-per-server": "サーバーの保護エンティティ上限（{0}）に達しています。登録できません。",
+  "chat-entityguard-not-whitelisted": "このエンティティ種別はこのサーバーのホワイトリストにありません。（{0}）"
+}

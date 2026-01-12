@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Listina entity",
+  "chat-entityguard-claimed": "Zabráno.",
+  "chat-entityguard-unbound": "Nárok zrušen.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Klikněte pravým tlačítkem na entitu pro zabrání nebo uvolnění. Zkopíruje polohu a stav, včetně připojitelných věcí/inventáře.</i></font>",
+  "chat-entityguard-deed-cooldown": "Počkejte prosím chvíli, než listinu znovu použijete.",
+  "chat-entityguard-info-too-long": "Jedno nebo více polí překračuje {0} znaků.",
+  "chat-entityguard-info-saved": "Informace o entitě uloženy.",
+  "gui-entityinfo-title": "Informace o entitě",
+  "gui-entityinfo-claimed": "Zabráno: {0}",
+  "gui-entityinfo-name": "Jméno:",
+  "gui-entityinfo-appearance": "Vzhled:",
+  "gui-entityinfo-wearing": "Na sobě:",
+  "gui-entityinfo-save": "Uložit",
+  "gui-entityinfo-cancel": "Zrušit",
+  "gui-entityinfo-maxchars": "({0} znaků max každé)",
+  "chat-entityguard-max-per-user": "Maximální počet chráněných entit je {0}. Nejprve uvolněte nějakou entitu!",
+  "chat-entityguard-max-per-server": "Server dosáhl maximálního počtu chráněných entit ({0}). Zabrání zamítnuto.",
+  "chat-entityguard-not-whitelisted": "Tento typ entity není na whitelistu tohoto serveru. ({0})"
+}

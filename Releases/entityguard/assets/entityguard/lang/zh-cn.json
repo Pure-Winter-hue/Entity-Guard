@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "实体契约",
+  "chat-entityguard-claimed": "已认领。",
+  "chat-entityguard-unbound": "已取消认领。",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>右键点击实体以认领或取消认领。会克隆位置与状态，包括附件/物品栏。</i></font>",
+  "chat-entityguard-deed-cooldown": "请稍等片刻再使用契约。",
+  "chat-entityguard-info-too-long": "一个或多个字段超过 {0} 个字符。",
+  "chat-entityguard-info-saved": "实体信息已保存。",
+  "gui-entityinfo-title": "实体信息",
+  "gui-entityinfo-claimed": "已认领：{0}",
+  "gui-entityinfo-name": "名称：",
+  "gui-entityinfo-appearance": "外观：",
+  "gui-entityinfo-wearing": "穿戴：",
+  "gui-entityinfo-save": "保存",
+  "gui-entityinfo-cancel": "取消",
+  "gui-entityinfo-maxchars": "（每项最多 {0} 个字符）",
+  "chat-entityguard-max-per-user": "受保护实体的最大数量为 {0}。请先取消认领一个实体！",
+  "chat-entityguard-max-per-server": "服务器已达到受保护实体的最大数量（{0}）。认领被拒绝。",
+  "chat-entityguard-not-whitelisted": "该实体类型不在此服务器的白名单中。（{0}）"
+}

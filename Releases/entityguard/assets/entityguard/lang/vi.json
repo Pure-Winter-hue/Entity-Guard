@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Chứng thư Thực thể",
+  "chat-entityguard-claimed": "Đã nhận quyền.",
+  "chat-entityguard-unbound": "Đã hủy quyền.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Nhấp chuột phải vào một thực thể để nhận hoặc hủy quyền. Sao chép vị trí và trạng thái, bao gồm đồ gắn kèm/túi đồ.</i></font>",
+  "chat-entityguard-deed-cooldown": "Vui lòng chờ một lát trước khi dùng chứng thư lại.",
+  "chat-entityguard-info-too-long": "Một hoặc nhiều trường vượt quá {0} ký tự.",
+  "chat-entityguard-info-saved": "Đã lưu thông tin thực thể.",
+  "gui-entityinfo-title": "Thông tin Thực thể",
+  "gui-entityinfo-claimed": "Đã nhận quyền: {0}",
+  "gui-entityinfo-name": "Tên:",
+  "gui-entityinfo-appearance": "Ngoại hình:",
+  "gui-entityinfo-wearing": "Đang mặc:",
+  "gui-entityinfo-save": "Lưu",
+  "gui-entityinfo-cancel": "Hủy",
+  "gui-entityinfo-maxchars": "(tối đa {0} ký tự mỗi trường)",
+  "chat-entityguard-max-per-user": "Số thực thể được bảo vệ tối đa là {0}. Hãy hủy quyền một thực thể trước!",
+  "chat-entityguard-max-per-server": "Máy chủ đã đạt số lượng thực thể được bảo vệ tối đa ({0}). Yêu cầu nhận quyền bị từ chối.",
+  "chat-entityguard-not-whitelisted": "Loại thực thể này không nằm trong danh sách cho phép của máy chủ này. ({0})"
+}

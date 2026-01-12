@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Акт сущности",
+  "chat-entityguard-claimed": "Закреплено.",
+  "chat-entityguard-unbound": "Закрепление снято.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Щёлкните правой кнопкой по сущности, чтобы закрепить или снять закрепление. Клонирует местоположение и состояние, включая прикреплённые предметы/инвентарь.</i></font>",
+  "chat-entityguard-deed-cooldown": "Пожалуйста, подождите немного перед повторным использованием акта.",
+  "chat-entityguard-info-too-long": "Одно или несколько полей превышают {0} символов.",
+  "chat-entityguard-info-saved": "Информация о сущности сохранена.",
+  "gui-entityinfo-title": "Информация о сущности",
+  "gui-entityinfo-claimed": "Закреплено: {0}",
+  "gui-entityinfo-name": "Имя:",
+  "gui-entityinfo-appearance": "Внешность:",
+  "gui-entityinfo-wearing": "Надето:",
+  "gui-entityinfo-save": "Сохранить",
+  "gui-entityinfo-cancel": "Отмена",
+  "gui-entityinfo-maxchars": "(не более {0} символов каждое)",
+  "chat-entityguard-max-per-user": "Максимальное число защищённых сущностей: {0}. Сначала снимите закрепление с сущности!",
+  "chat-entityguard-max-per-server": "Сервер достиг максимального числа защищённых сущностей ({0}). Закрепление отклонено.",
+  "chat-entityguard-not-whitelisted": "Этот тип сущности не входит в белый список сервера. ({0})"
+}

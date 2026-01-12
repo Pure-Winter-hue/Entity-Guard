@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "實體契約",
+  "chat-entityguard-claimed": "已認領。",
+  "chat-entityguard-unbound": "已取消認領。",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>以滑鼠右鍵點擊實體來認領或取消認領。會複製位置與狀態，包含附加物/物品欄。</i></font>",
+  "chat-entityguard-deed-cooldown": "請稍等片刻再使用契約。",
+  "chat-entityguard-info-too-long": "一個或多個欄位超過 {0} 個字元。",
+  "chat-entityguard-info-saved": "實體資訊已儲存。",
+  "gui-entityinfo-title": "實體資訊",
+  "gui-entityinfo-claimed": "已認領：{0}",
+  "gui-entityinfo-name": "名稱：",
+  "gui-entityinfo-appearance": "外觀：",
+  "gui-entityinfo-wearing": "穿戴：",
+  "gui-entityinfo-save": "儲存",
+  "gui-entityinfo-cancel": "取消",
+  "gui-entityinfo-maxchars": "（每項最多 {0} 個字元）",
+  "chat-entityguard-max-per-user": "受保護實體的最大數量為 {0}。請先取消認領一個實體！",
+  "chat-entityguard-max-per-server": "伺服器已達到受保護實體的最大數量（{0}）。認領被拒絕。",
+  "chat-entityguard-not-whitelisted": "此實體類型不在此伺服器的白名單中。（{0}）"
+}

@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "โฉนดเอนทิตี",
+  "chat-entityguard-claimed": "ยึดครองแล้ว.",
+  "chat-entityguard-unbound": "ยกเลิกการยึดครองแล้ว.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>คลิกขวาที่เอนทิตีเพื่อยึดครองหรือยกเลิกการยึดครอง คัดลอกตำแหน่งและสถานะ รวมถึงอุปกรณ์ติดพ่วง/ช่องเก็บของ</i></font>",
+  "chat-entityguard-deed-cooldown": "โปรดรอสักครู่ก่อนใช้โฉนดอีกครั้ง.",
+  "chat-entityguard-info-too-long": "มีหนึ่งฟิลด์หรือมากกว่าที่เกิน {0} อักขระ.",
+  "chat-entityguard-info-saved": "บันทึกข้อมูลเอนทิตีแล้ว.",
+  "gui-entityinfo-title": "ข้อมูลเอนทิตี",
+  "gui-entityinfo-claimed": "ยึดครอง: {0}",
+  "gui-entityinfo-name": "ชื่อ:",
+  "gui-entityinfo-appearance": "รูปลักษณ์:",
+  "gui-entityinfo-wearing": "สวมใส่:",
+  "gui-entityinfo-save": "บันทึก",
+  "gui-entityinfo-cancel": "ยกเลิก",
+  "gui-entityinfo-maxchars": "(สูงสุด {0} อักขระต่อช่อง)",
+  "chat-entityguard-max-per-user": "จำนวนเอนทิตีที่ป้องกันได้สูงสุดคือ {0} โปรดยกเลิกการยึดครองเอนทิตีก่อน!",
+  "chat-entityguard-max-per-server": "เซิร์ฟเวอร์ถึงจำนวนเอนทิตีที่ป้องกันได้สูงสุดแล้ว ({0}) การยึดครองถูกปฏิเสธ.",
+  "chat-entityguard-not-whitelisted": "เอนทิตีชนิดนี้ไม่อยู่ในไวท์ลิสต์ของเซิร์ฟเวอร์นี้. ({0})"
+}

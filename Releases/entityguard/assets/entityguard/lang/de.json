@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entitätsurkunde",
+  "chat-entityguard-claimed": "Beansprucht.",
+  "chat-entityguard-unbound": "Anspruch aufgehoben.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Rechtsklick auf eine Entität, um sie zu beanspruchen oder freizugeben. Klont Position und Zustand, einschließlich Anbauteilen/Inventar.</i></font>",
+  "chat-entityguard-deed-cooldown": "Bitte warte einen Moment, bevor du die Urkunde erneut benutzt.",
+  "chat-entityguard-info-too-long": "Ein oder mehrere Felder überschreiten {0} Zeichen.",
+  "chat-entityguard-info-saved": "Entitätsinfo gespeichert.",
+  "gui-entityinfo-title": "Entitätsinfo",
+  "gui-entityinfo-claimed": "Beansprucht: {0}",
+  "gui-entityinfo-name": "Name:",
+  "gui-entityinfo-appearance": "Aussehen:",
+  "gui-entityinfo-wearing": "Trägt:",
+  "gui-entityinfo-save": "Speichern",
+  "gui-entityinfo-cancel": "Abbrechen",
+  "gui-entityinfo-maxchars": "({0} Zeichen max. je Feld)",
+  "chat-entityguard-max-per-user": "Die maximale Anzahl geschützter Entitäten beträgt {0}. Gib zuerst eine Entität frei!",
+  "chat-entityguard-max-per-server": "Der Server hat die maximale Anzahl geschützter Entitäten ({0}) erreicht. Beanspruchung abgelehnt.",
+  "chat-entityguard-not-whitelisted": "Dieser Entitätstyp steht nicht auf der Whitelist dieses Servers. ({0})"
+}

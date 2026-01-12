@@ -1,0 +1,32 @@
+{
+  "code": "entitydeed",
+  "class": "ItemEntityDeed",
+  "creativeinventory": { "general": ["*"] },
+  "shape": { "base": "item/deed" },
+  "textures": { "deed": { "base": "item/deed" } },
+	materialDensity: 210,
+	fpHandTransform: {
+		translation: { x: 0.15, y: -0.5, z: 0 },
+		rotation: { x: -25, y: -17, z: -16 },
+		origin: { x: 0.5, y: 0.5, z: 0.1 },
+		scale: 2.55
+	},
+	tpHandTransform: {
+		translation: { x: 0.2, y: 1.15, z: 2.4 },
+		rotation: { x: -15, y: -70, z: 14 },
+		origin: { x: -0.8, y: -1.47, z: -0.3899 },
+		scale: 0.58
+	},
+	groundTransform: {
+		translation: { x: 0, y: -0.1, z: 0 },
+		rotation: { x: 164, y: 14, z: 0 },
+		origin: { x: 0.5, y: 0.5, z: 0.08 },
+		scale: 3.03
+	},
+	guiTransform: {
+		translation: { x: 9, y: -23, z: -1 },
+		rotation: { x: 109, y: 180, z: 19 },
+		origin: { x: 0.5299, y: 0.55, z: 0 },
+		scale: 1.62
+	}
+}

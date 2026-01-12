@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Acta de entidad",
+  "chat-entityguard-claimed": "Reclamado.",
+  "chat-entityguard-unbound": "Reclamación removida.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Haz clic derecho en una entidad para reclamarla o quitar el reclamo. Clona ubicación y estado, incluidos adjuntos/inventario.</i></font>",
+  "chat-entityguard-deed-cooldown": "Espera un momento antes de volver a usar el acta.",
+  "chat-entityguard-info-too-long": "Uno o más campos superan los {0} caracteres.",
+  "chat-entityguard-info-saved": "Información de la entidad guardada.",
+  "gui-entityinfo-title": "Info de la entidad",
+  "gui-entityinfo-claimed": "Reclamado: {0}",
+  "gui-entityinfo-name": "Nombre:",
+  "gui-entityinfo-appearance": "Apariencia:",
+  "gui-entityinfo-wearing": "Usa:",
+  "gui-entityinfo-save": "Guardar",
+  "gui-entityinfo-cancel": "Cancelar",
+  "gui-entityinfo-maxchars": "({0} caracteres máx. cada uno)",
+  "chat-entityguard-max-per-user": "El número máximo de entidades protegidas es {0}. ¡Quita el reclamo de una entidad primero!",
+  "chat-entityguard-max-per-server": "El servidor ha alcanzado el máximo de entidades protegidas ({0}). Reclamo denegado.",
+  "chat-entityguard-not-whitelisted": "Este tipo de entidad no está en la lista blanca de este servidor. ({0})"
+}

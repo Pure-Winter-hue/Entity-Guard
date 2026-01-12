@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entiteettiasiakirja",
+  "chat-entityguard-claimed": "Vallattu.",
+  "chat-entityguard-unbound": "Varaus poistettu.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Napsauta olentoa hiiren oikealla painikkeella ottaaksesi sen haltuun tai vapauttaaksesi. Kloonaa sijainnin ja tilan, mukaan lukien liitteet/inventaarion.</i></font>",
+  "chat-entityguard-deed-cooldown": "Odota hetki ennen kuin käytät asiakirjaa uudelleen.",
+  "chat-entityguard-info-too-long": "Yksi tai useampi kenttä ylittää {0} merkkiä.",
+  "chat-entityguard-info-saved": "Entiteetin tiedot tallennettu.",
+  "gui-entityinfo-title": "Entiteetin tiedot",
+  "gui-entityinfo-claimed": "Vallattu: {0}",
+  "gui-entityinfo-name": "Nimi:",
+  "gui-entityinfo-appearance": "Ulkonäkö:",
+  "gui-entityinfo-wearing": "Yllä:",
+  "gui-entityinfo-save": "Tallenna",
+  "gui-entityinfo-cancel": "Peruuta",
+  "gui-entityinfo-maxchars": "({0} merkkiä enintään / kenttä)",
+  "chat-entityguard-max-per-user": "Suojattujen entiteettien enimmäismäärä on {0}. Vapauta entiteetti ensin!",
+  "chat-entityguard-max-per-server": "Palvelin on saavuttanut suojattujen entiteettien enimmäismäärän ({0}). Varaus evätty.",
+  "chat-entityguard-not-whitelisted": "Tämä entiteettityyppi ei ole tämän palvelimen valkoisella listalla. ({0})"
+}

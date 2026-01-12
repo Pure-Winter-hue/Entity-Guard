@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Varlık Senedi",
+  "chat-entityguard-claimed": "Sahiplenildi.",
+  "chat-entityguard-unbound": "Sahiplenme kaldırıldı.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Bir varlığı sahiplenmek veya sahiplenmeyi kaldırmak için sağ tıklayın. Eklentiler/envanter dahil konumu ve durumu kopyalar.</i></font>",
+  "chat-entityguard-deed-cooldown": "Senedi tekrar kullanmadan önce lütfen biraz bekleyin.",
+  "chat-entityguard-info-too-long": "Bir veya daha fazla alan {0} karakteri aşıyor.",
+  "chat-entityguard-info-saved": "Varlık bilgisi kaydedildi.",
+  "gui-entityinfo-title": "Varlık Bilgisi",
+  "gui-entityinfo-claimed": "Sahiplenildi: {0}",
+  "gui-entityinfo-name": "Ad:",
+  "gui-entityinfo-appearance": "Görünüm:",
+  "gui-entityinfo-wearing": "Üzerinde:",
+  "gui-entityinfo-save": "Kaydet",
+  "gui-entityinfo-cancel": "İptal",
+  "gui-entityinfo-maxchars": "(her biri en fazla {0} karakter)",
+  "chat-entityguard-max-per-user": "Korunan varlıkların azami sayısı {0}. Önce bir varlığın sahiplenmesini kaldırın!",
+  "chat-entityguard-max-per-server": "Sunucu, korunan varlıkların azami sayısına ulaştı ({0}). Sahiplenme reddedildi.",
+  "chat-entityguard-not-whitelisted": "Bu varlık türü bu sunucunun beyaz listesinde değil. ({0})"
+}

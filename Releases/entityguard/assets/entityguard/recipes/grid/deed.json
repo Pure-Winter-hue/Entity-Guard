@@ -1,0 +1,33 @@
+[
+    {
+    "enabled": true,
+    "ingredientPattern": "GC",
+    "ingredients": {
+        "G": {
+            "type": "item",
+            "code": "game:feather"
+        },
+        "C": {
+            "type": "item",
+            "code": "game:thatch"
+        }
+    },
+    "width": 2,
+    "height": 1,
+    "recipeGroup": 1,
+    "shapeless": true,
+    "output": {
+        "type": "item",
+        "code": "entityguard:entitydeed"
+    }
+}
+]
+
+
+
+
+
+
+
+
+

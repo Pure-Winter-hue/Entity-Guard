@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Einingaskjal",
+  "chat-entityguard-claimed": "Krafa gerð.",
+  "chat-entityguard-unbound": "Krafa afnumin.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Hægri-smelltu á veru til að gera kröfu eða afnema kröfu. Klónar staðsetningu og ástand, þar á meðal viðhengi/birgðir.</i></font>",
+  "chat-entityguard-deed-cooldown": "Bíddu aðeins áður en þú notar skjalið aftur.",
+  "chat-entityguard-info-too-long": "Einn eða fleiri reitir fara yfir {0} stafi.",
+  "chat-entityguard-info-saved": "Upplýsingar um veru vistaðar.",
+  "gui-entityinfo-title": "Upplýsingar um veru",
+  "gui-entityinfo-claimed": "Krafa: {0}",
+  "gui-entityinfo-name": "Nafn:",
+  "gui-entityinfo-appearance": "Útlit:",
+  "gui-entityinfo-wearing": "Klæðist:",
+  "gui-entityinfo-save": "Vista",
+  "gui-entityinfo-cancel": "Hætta við",
+  "gui-entityinfo-maxchars": "({0} stafir að hámarki í hverjum)",
+  "chat-entityguard-max-per-user": "Hámarksfjöldi verndaðra vera er {0}. Afnemdu kröfu fyrst!",
+  "chat-entityguard-max-per-server": "Þjónninn hefur náð hámarksfjölda verndaðra vera ({0}). Krafa hafnað.",
+  "chat-entityguard-not-whitelisted": "Þessi verutegund er ekki á hvítlista þjónsins. ({0})"
+}

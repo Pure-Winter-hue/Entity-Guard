@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Entiteitsakte",
+  "chat-entityguard-claimed": "Geclaimd.",
+  "chat-entityguard-unbound": "Claim opgeheven.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Klik met rechts op een entiteit om te claimen of vrij te geven. Kloont locatie en toestand, inclusief bevestigingen/inventaris.</i></font>",
+  "chat-entityguard-deed-cooldown": "Wacht even voordat je de akte opnieuw gebruikt.",
+  "chat-entityguard-info-too-long": "Een of meer velden zijn langer dan {0} tekens.",
+  "chat-entityguard-info-saved": "Entiteitsinfo opgeslagen.",
+  "gui-entityinfo-title": "Entiteitsinfo",
+  "gui-entityinfo-claimed": "Geclaimd: {0}",
+  "gui-entityinfo-name": "Naam:",
+  "gui-entityinfo-appearance": "Uiterlijk:",
+  "gui-entityinfo-wearing": "Draagt:",
+  "gui-entityinfo-save": "Opslaan",
+  "gui-entityinfo-cancel": "Annuleren",
+  "gui-entityinfo-maxchars": "({0} tekens max per veld)",
+  "chat-entityguard-max-per-user": "Het maximale aantal beschermde entiteiten is {0}. Geef eerst een entiteit vrij!",
+  "chat-entityguard-max-per-server": "De server heeft het maximale aantal beschermde entiteiten ({0}) bereikt. Claim geweigerd.",
+  "chat-entityguard-not-whitelisted": "Dit entiteittype staat niet op de whitelist van deze server. ({0})"
+}

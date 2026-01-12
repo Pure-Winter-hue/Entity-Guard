@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|c:\\users\\phoenix\\source\\repos\\entityguard\\entityguard\\assets\\entityguard\\lang\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|solutionrelative:entityguard\\assets\\entityguard\\lang\\en.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|c:\\users\\phoenix\\source\\repos\\entityguard\\entityguard\\modinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|solutionrelative:entityguard\\modinfo.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|c:\\users\\phoenix\\source\\repos\\entityguard\\entityguard\\assets\\entityguard\\itemtypes\\entitydeed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|solutionrelative:entityguard\\assets\\entityguard\\itemtypes\\entitydeed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|c:\\users\\phoenix\\source\\repos\\entityguard\\entityguard\\assets\\entityguard\\recipes\\grid\\deed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB2100BC-F653-402A-9FBA-EA463C2BD4FC}|EntityGuard\\EntityGuard.csproj|solutionrelative:entityguard\\assets\\entityguard\\recipes\\grid\\deed.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "en.json",
+              "DocumentMoniker": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\lang\\en.json",
+              "RelativeDocumentMoniker": "EntityGuard\\assets\\entityguard\\lang\\en.json",
+              "ToolTip": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\lang\\en.json",
+              "RelativeToolTip": "EntityGuard\\assets\\entityguard\\lang\\en.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-10T01:28:54.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "modinfo.json",
+              "DocumentMoniker": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\modinfo.json",
+              "RelativeDocumentMoniker": "EntityGuard\\modinfo.json",
+              "ToolTip": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\modinfo.json",
+              "RelativeToolTip": "EntityGuard\\modinfo.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-09T01:37:14.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "deed.json",
+              "DocumentMoniker": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\recipes\\grid\\deed.json",
+              "RelativeDocumentMoniker": "EntityGuard\\assets\\entityguard\\recipes\\grid\\deed.json",
+              "ToolTip": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\recipes\\grid\\deed.json",
+              "RelativeToolTip": "EntityGuard\\assets\\entityguard\\recipes\\grid\\deed.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwBQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T13:01:45.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "entitydeed.json",
+              "DocumentMoniker": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\itemtypes\\entitydeed.json",
+              "RelativeDocumentMoniker": "EntityGuard\\assets\\entityguard\\itemtypes\\entitydeed.json",
+              "ToolTip": "C:\\Users\\Phoenix\\source\\repos\\EntityGuard\\EntityGuard\\assets\\entityguard\\itemtypes\\entitydeed.json",
+              "RelativeToolTip": "EntityGuard\\assets\\entityguard\\itemtypes\\entitydeed.json",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-08T13:01:41.01Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

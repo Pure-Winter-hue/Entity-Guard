@@ -1,0 +1,20 @@
+{
+  "item-entitydeed": "Escritura de Entidade",
+  "chat-entityguard-claimed": "Reivindicado.",
+  "chat-entityguard-unbound": "Reivindicação removida.",
+  "itemdesc-entitydeed": "<font color=\"#99c9f9\"><i>Clique com o botão direito numa entidade para reivindicar ou remover a reivindicação. Clona a localização e o estado, incluindo anexos/inventário.</i></font>",
+  "chat-entityguard-deed-cooldown": "Aguarde um momento antes de voltar a usar a escritura.",
+  "chat-entityguard-info-too-long": "Um ou mais campos excedem {0} caracteres.",
+  "chat-entityguard-info-saved": "Informação da entidade guardada.",
+  "gui-entityinfo-title": "Info da Entidade",
+  "gui-entityinfo-claimed": "Reivindicado: {0}",
+  "gui-entityinfo-name": "Nome:",
+  "gui-entityinfo-appearance": "Aparência:",
+  "gui-entityinfo-wearing": "A usar:",
+  "gui-entityinfo-save": "Guardar",
+  "gui-entityinfo-cancel": "Cancelar",
+  "gui-entityinfo-maxchars": "({0} caracteres máx. cada)",
+  "chat-entityguard-max-per-user": "O número máximo de entidades protegidas é {0}. Remova a reivindicação de uma entidade primeiro!",
+  "chat-entityguard-max-per-server": "O servidor atingiu o máximo de entidades protegidas ({0}). Reivindicação negada.",
+  "chat-entityguard-not-whitelisted": "Este tipo de entidade não está na lista de permissões deste servidor. ({0})"
+}
